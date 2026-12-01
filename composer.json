@@ -43,8 +43,6 @@
         "flarum/tags": "Chapter discussions in a tag of your choice",
         "flarum/gdpr": "Libraries, places and ratings in a member's data export and erasure",
         "ernestdefoe/kiosk": "Sell series and chapters, with early access",
-        "ernestdefoe/renown": "XP for publishing and finishing chapters",
-        "ernestdefoe/spoiler-shield": "Chapter talk blurred past each member's place",
         "ernestdefoe/page-builder": "The five widgets as Page Builder blocks",
         "fof/forum-widgets-core": "The five widgets in FoF's widget sections (and Bespoke's zones)"
     },
@@ -71,8 +69,6 @@
                 "flarum/tags",
                 "flarum/gdpr",
                 "ernestdefoe/kiosk",
-                "ernestdefoe/renown",
-                "ernestdefoe/spoiler-shield",
                 "ernestdefoe/page-builder",
                 "fof/forum-widgets-core"
             ]
