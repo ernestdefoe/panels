@@ -20,5 +20,5 @@ parameters:
         - src/Kiosk
     # Kiosk and flarum/tags are optional: their classes load only when they're enabled.
     ignoreErrors:
-        - '#Ernestdefoe\\Kiosk\\#'
+        - '#ErnestDefoe\\Kiosk\\#'
         - '#Flarum\\Discussion\\Discussion::tags\(\)#'

@@ -2,7 +2,7 @@
 
 namespace ErnestDefoe\Panels\Kiosk;
 
-use Ernestdefoe\Kiosk\Unlock\UnlockType;
+use ErnestDefoe\Kiosk\Unlock\UnlockType;
 use ErnestDefoe\Panels\Model\Chapter;
 use ErnestDefoe\Panels\Pages;
 use Flarum\Http\UrlGenerator;

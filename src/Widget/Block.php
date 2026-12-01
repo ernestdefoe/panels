@@ -2,7 +2,7 @@
 
 namespace ErnestDefoe\Panels\Widget;
 
-use Ernestdefoe\PageBuilder\Block\BlockInterface;
+use ErnestDefoe\PageBuilder\Block\BlockInterface;
 use Flarum\User\User;
 use Symfony\Contracts\Translation\TranslatorInterface;
 

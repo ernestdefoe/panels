@@ -34,6 +34,10 @@
         "ext-gd": "*",
         "flarum/core": "^2.0"
     },
+    "conflict": {
+        "ernestdefoe/kiosk": "<1.5.2",
+        "ernestdefoe/page-builder": "<3.18.2"
+    },
     "suggest": {
         "ext-zip": ".cbz / .zip uploads and chapter downloads",
         "flarum/tags": "Chapter discussions in a tag of your choice",

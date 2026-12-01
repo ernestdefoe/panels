@@ -208,15 +208,15 @@ $extenders = [
     // Sell series and chapters (paid, or early access) through Kiosk.
     (new Extend\Conditional())
         ->whenExtensionEnabled('ernestdefoe-kiosk', fn () => [
-            new \Ernestdefoe\Kiosk\Extend\UnlockType('panels-series', \ErnestDefoe\Panels\Kiosk\SeriesUnlock::class),
-            new \Ernestdefoe\Kiosk\Extend\UnlockType('panels-chapter', \ErnestDefoe\Panels\Kiosk\ChapterUnlock::class),
+            new \ErnestDefoe\Kiosk\Extend\UnlockType('panels-series', \ErnestDefoe\Panels\Kiosk\SeriesUnlock::class),
+            new \ErnestDefoe\Kiosk\Extend\UnlockType('panels-chapter', \ErnestDefoe\Panels\Kiosk\ChapterUnlock::class),
         ]),
 ];
 
 // Page Builder blocks only offer the widgets in its editor; the client fetches like every other host.
-if (class_exists(\Ernestdefoe\PageBuilder\Extend\PageBuilderBlock::class)) {
+if (class_exists(\ErnestDefoe\PageBuilder\Extend\PageBuilderBlock::class)) {
     foreach (['NewChapters', 'ContinueReading', 'Trending', 'Spotlight', 'Stats'] as $block) {
-        $extenders[] = new \Ernestdefoe\PageBuilder\Extend\PageBuilderBlock('ErnestDefoe\\Panels\\Widget\\'.$block.'Block');
+        $extenders[] = new \ErnestDefoe\PageBuilder\Extend\PageBuilderBlock('ErnestDefoe\\Panels\\Widget\\'.$block.'Block');
     }
 }
 

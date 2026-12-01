@@ -241,7 +241,7 @@ class Access
             return [];
         }
 
-        return $this->memo($actor, 'kiosk:'.$type, fn () => array_map('intval', resolve(\Ernestdefoe\Kiosk\Service\Access::class)->ids($actor, $type)));
+        return $this->memo($actor, 'kiosk:'.$type, fn () => array_map('intval', resolve(\ErnestDefoe\Kiosk\Service\Access::class)->ids($actor, $type)));
     }
 
     /**
@@ -262,7 +262,7 @@ class Access
 
     public function kiosk(): bool
     {
-        return class_exists(\Ernestdefoe\Kiosk\Service\Access::class) && $this->extensions->isEnabled('ernestdefoe-kiosk');
+        return class_exists(\ErnestDefoe\Kiosk\Service\Access::class) && $this->extensions->isEnabled('ernestdefoe-kiosk');
     }
 
     /**
