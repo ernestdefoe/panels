@@ -258,7 +258,7 @@ class PanelsTest extends TestCase
         $discussion = $json['data']['discussionId'];
         $this->assertNotNull($discussion);
 
-        [$status, $json, $raw] = $this->call("GET", "/api/discussions/$discussion?include=firstPost", null);
+        [$status, $json, $raw] = $this->call('GET', "/api/discussions/$discussion?include=firstPost", null);
         $this->assertSame(200, $status);
         $this->assertStringStartsWith('Mine · ', $json['data']['attributes']['title']);
         $this->assertSame('1', $json['data']['attributes']['panelsChapter']['chapter']['number']);
@@ -272,7 +272,7 @@ class PanelsTest extends TestCase
     {
         [$status, $json] = $this->call('POST', '/api/panels/takedowns', null, [
             'targetType' => 'chapter', 'targetId' => 1, 'name' => 'Rights Holder', 'email' => 'legal@example.com',
-            'work' => 'Our original comic, page for page', 'urls' => "https://panels.test/read/ink/1", 'signature' => 'R. Holder',
+            'work' => 'Our original comic, page for page', 'urls' => 'https://panels.test/read/ink/1', 'signature' => 'R. Holder',
             'goodFaith' => true, 'accurate' => true,
         ]);
         $this->assertSame(201, $status, json_encode($json));

@@ -17,7 +17,7 @@ use Psr\Http\Message\ServerRequestInterface;
  * DELETE /api/panels/series/{id}/library                   out of the library
  * POST   /api/panels/series/{id}/rating   {rating: 1–5 | null}
  * POST   /api/panels/age                                   "I am 18 or older"
- * POST   /api/panels/progress/merge       {places: [{seriesId, chapterId, page, pages}]} a guest's places, after sign-in
+ * POST   /api/panels/progress/merge       {places: [{seriesId, chapterId, page, pages}]} a guest's places, after sign-in.
  */
 class LibraryController extends Controller
 {

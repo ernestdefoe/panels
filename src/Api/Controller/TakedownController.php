@@ -251,6 +251,7 @@ class TakedownController extends Controller
             '{reason}' => (string) $takedown->reason,
             '{counter}' => $what === 'counter' ? json_encode($takedown->counter, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) : '',
         ]);
+
         try {
             $this->mailer->raw($body, function ($message) use ($takedown, $forum) {
                 $message->to($takedown->claimant_email, $takedown->claimant_name)

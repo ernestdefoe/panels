@@ -16,7 +16,7 @@ use Psr\Http\Message\ServerRequestInterface;
 
 /**
  * POST /api/panels/chapters/{id}/progress  {page, pages, finished}  the reader, every few seconds
- * POST /api/panels/chapters/{id}/read      {read: bool, upTo: bool}  the series page's marks
+ * POST /api/panels/chapters/{id}/read      {read: bool, upTo: bool}  the series page's marks.
  *
  * A chapter counts as read once (one row), which is when Renown and Spoiler Shield hear of it
  * and the day's reader count goes up.

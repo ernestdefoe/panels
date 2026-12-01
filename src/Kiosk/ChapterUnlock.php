@@ -2,9 +2,9 @@
 
 namespace ErnestDefoe\Panels\Kiosk;
 
+use Ernestdefoe\Kiosk\Unlock\UnlockType;
 use ErnestDefoe\Panels\Model\Chapter;
 use ErnestDefoe\Panels\Pages;
-use Ernestdefoe\Kiosk\Unlock\UnlockType;
 use Flarum\Http\UrlGenerator;
 use Flarum\Locale\TranslatorInterface;
 use Flarum\User\User;

@@ -115,6 +115,7 @@ class Archive
             throw new Refused('ernestdefoe-panels.api.refused.damaged');
         }
         $data = '';
+
         try {
             while (! feof($stream)) {
                 $chunk = fread($stream, 65536);

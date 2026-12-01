@@ -12,9 +12,9 @@ use ErnestDefoe\Panels\Model\Import;
 use ErnestDefoe\Panels\Model\Page;
 use ErnestDefoe\Panels\Model\Series;
 use Flarum\Foundation\Paths;
+use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\User\User;
 use Illuminate\Contracts\Cache\Repository as Cache;
-use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Database\ConnectionInterface;
 use Psr\Http\Message\UploadedFileInterface;
 use ZipArchive;
@@ -105,6 +105,7 @@ class Pages
         $zip = new ZipArchive();
         if (! Archive::looksLikeZip($head) || $zip->open($path, ZipArchive::RDONLY) !== true) {
             @unlink($path);
+
             throw new Refused('ernestdefoe-panels.api.refused.not_archive');
         }
 
@@ -114,6 +115,7 @@ class Pages
         } catch (Refused $e) {
             $zip->close();
             @unlink($path);
+
             throw $e;
         }
         $zip->close();
@@ -159,6 +161,7 @@ class Pages
 
         while ($import->done < $import->total && microtime(true) - $started < self::STEP_SECONDS) {
             [$index, $name] = $import->entries[$import->done];
+
             try {
                 $bytes = $this->archive->read($zip, (int) $index, $limit);
                 $report['read'] = (int) ($report['read'] ?? 0) + strlen($bytes);

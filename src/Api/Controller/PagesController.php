@@ -21,7 +21,7 @@ use Psr\Http\Message\UploadedFileInterface;
  * PATCH  /api/panels/chapters/{id}/pages    {order: [pageId, …]}
  * DELETE /api/panels/pages/{id}             a page (and the rest of its strip)
  * POST   /api/panels/chapters/{id}/import   one .cbz / .zip (archive): checked, then kept for…
- * POST   /api/panels/imports/{id}/step      …the browser to call until it's done (4 s a step)
+ * POST   /api/panels/imports/{id}/step      …the browser to call until it's done (4 s a step).
  */
 class PagesController extends Controller
 {
@@ -80,6 +80,7 @@ class PagesController extends Controller
                 } catch (Refused $e) {
                     $import->state = 'failed';
                     $import->save();
+
                     throw $e;
                 }
             }
@@ -98,6 +99,7 @@ class PagesController extends Controller
         });
         foreach (array_slice($files, 0, self::PER_REQUEST) as $file) {
             $name = mb_substr(basename((string) $file->getClientFilename()), 0, 150);
+
             try {
                 if ($file->getError() !== UPLOAD_ERR_OK) {
                     throw new Refused('ernestdefoe-panels.api.refused.incomplete');

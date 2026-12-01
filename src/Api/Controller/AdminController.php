@@ -23,7 +23,7 @@ use Psr\Http\Message\UploadedFileInterface;
  * PATCH  /api/panels/genres/{id}     admin: {name, position}
  * DELETE /api/panels/genres/{id}     admin
  * POST   /api/panels/watermark       admin: the PNG burnt into pages (when switched on)
- * DELETE /api/panels/watermark       admin
+ * DELETE /api/panels/watermark       admin.
  */
 class AdminController extends Controller
 {
