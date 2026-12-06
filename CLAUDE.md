@@ -2,7 +2,7 @@
 
 - **Commit straight to `main` and push. Never open a pull request on this repo.** Commit subjects are conventional (`feat:`, `fix:`).
 - `js/dist` is committed and is what forums load. After any change under `js/src`, run `npm run build` in `js/` (from a fresh `npm ci`) and commit the bundle.
-- Publishing a release is Ernest's click. Every change goes to the Command Center for review first. New extension: dev + ernestdefoe.dev only until Ernest has tested it.
+- Publishing a release is Ernest's click. Every change goes to the Command Center for review first. New extension: dev + showcase.ernestdefoe.online only until Ernest has tested it.
 - Scope and Ernest's decisions: `~/github/command-center/scopes/panels.md`.
 
 ## Design rules that exist for a reason
